@@ -1,4 +1,4 @@
-const CACHE = 'stk-org-chart-shell-v11';
+const CACHE = 'stk-org-chart-shell-v12';
 
 function isSupabaseTraffic(url) {
   const host = url.hostname.toLowerCase();
